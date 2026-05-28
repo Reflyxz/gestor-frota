@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Frota</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="formulario">
+            <h1>Gestor de Frota Industrial</h1>
+            <p>Cadastre veículos para o pátio da concessionária digital.</p>
+
+            <label for="marca">Marca:</label>
+            <input type="text" id="marca" placeholder="Digite a marca" onkeyup="atualizarPreview()">
+
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" placeholder="Digite o modelo">
+
+            <label for="ano">Ano:</label>
+            <input type="number" id="ano" placeholder="Digite o ano">
+
+            <p id="preview">Preview da marca: </p>
+
+            <button onclick="fabricarCarro()">Fabricar Carro</button>
+        </section>
+
+        <section class="area-patio">
+            <h2>Pátio de Carros</h2>
+            <div id="patio"></div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
